@@ -5,7 +5,9 @@ When the bit is set, the overlay map will be used. Otherwise, the normal map wil
 When the VIA initializes, the overlay bit will be set. 
 
 On the SE, the memory map will switch automatically upon the first access to the ROM region
-at 0x40 0000 to 0x4F FFFF.
+at 0x40 0000 to 0x4F FFFF. With a standard ROM, this occurs almost immediately, since the start
+vector that the 68000 loads from address 0x00 0004 to determine where to begin execution, points
+to 0x40 002a. 
 
 ## Original Macintosh Overlay Memory Map
 | Start     | End       |   Mapping   |
